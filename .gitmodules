@@ -1,3 +1,6 @@
 [submodule "sql-server-docker"]
 	path = sql-server-docker
 	url = https://github.com/alberdjuniawan/setup-mssql-bdp.git
+[submodule "sql-ddl-examples"]
+	path = sql-ddl-examples
+	url = https://github.com/alberdjuniawan/sql-ddl-bdp.git
