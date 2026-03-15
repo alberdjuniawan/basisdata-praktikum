@@ -1,0 +1,3 @@
+[submodule "sql-server-docker"]
+	path = sql-server-docker
+	url = https://github.com/alberdjuniawan/setup-mssql-bdp.git
